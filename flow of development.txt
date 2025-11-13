@@ -1,0 +1,19 @@
+front end
+---------
+admin sign up page
+admin log in page
+create student profile
+list all students with some data
+update student details
+delete student data
+get the detail of a student data
+
+back end
+---------
+add student detail
+get all the student with some data
+get the detail of a student
+update the student detail
+delete the student detail
+
+
